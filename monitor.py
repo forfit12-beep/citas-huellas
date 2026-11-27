@@ -5,8 +5,8 @@ import requests
 from playwright.sync_api import sync_playwright
 
 # ================= CONFIGURACIÓN =================
-TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
-TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+TELEGRAM_TOKEN = os.environ["8962506764:AAFRLsSnaxmDQJqWKfZk0nWnybbeH1mvWWU"]
+TELEGRAM_CHAT_ID = os.environ["6998750482"]
 
 DATOS_USUARIO = {
     "tipo_doc": "NIE",  # "NIE" o "PASAPORTE"
